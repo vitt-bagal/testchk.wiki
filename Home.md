@@ -37,6 +37,7 @@ index a7e2dbef..48ee59de 100644
    # a branch like 'master' or 'release-0.2', or a tag like 'v0.2'.
    _PULL_BASE_REF: 'master'
 -  _STAGING_PROJECT: 'k8s-staging-csi'
+
 diff --git a/release-tools/build.make b/release-tools/build.make
 index 5c9793c2..df30c9d2 100644
 --- a/release-tools/build.make
